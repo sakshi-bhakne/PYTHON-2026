@@ -20,6 +20,21 @@ class Student:
         print("Name: ",self.name)
         print("Roll_no: ",self.roll_no)
         print("Marks: ",self.marks)
+try:
+    roll_no = int(input("enter roll number : "))
+    name = input("enter name : ")
+    marks = int(input("enter marks: "))
+
+    if marks <  0 or marks> 100:
+        raise ValueError("marks must be between 0 and 100.")
+    s1 = Student(name,roll_no,marks)
+    s1.display()
+except ValueError as e :
+    print("Erroe: ",e)
+finally:
+    print("Program completed")
+
+
 #Create an obj.
 s1 = Student("Sakshi",101,80)
 #Call display method.
