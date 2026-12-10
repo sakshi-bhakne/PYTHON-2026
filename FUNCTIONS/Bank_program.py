@@ -28,9 +28,14 @@ class BankAccount:
             print("balance updated successfully!")
         else:
             print("invalid balance")
+class saving_account(BankAccount):
+    def cal_intrest(self):
+        intrest = self.get_balance() * 5/100
+        print("intrest: ",intrest)
+    
 
 
-
+#create chile classs obj.
 
 a1 = BankAccount("Sakshi",101,10000)#a1 is a object.we have created one object.
 a1.display()#calling display method to display the information given to the object
@@ -42,5 +47,10 @@ print("current balance: ",a1.get_balance())#using getter
 
 a1.set_balance(2000)
 print("New balance: ",a1.get_balance())#using stter
+
+s1 = saving_account("sakshi",101,57000)
+s1.display()
+s1.cal_intrest()
+
 
 

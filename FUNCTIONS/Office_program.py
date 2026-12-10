@@ -14,8 +14,16 @@ class office:
             print("updated salary: ",self.salary)
         else:
             print("invalid salary")
+# class employee:#container method.
+#     def __init__(self):
+#         self.office = office("sakshi",101,50000)
+#     def show_employee(self):
+#         self.office.display()
 e1 = office("sakshi",101,50000)
 e1.display()
 e1.increase_salary(7000)
+
+# o1 = employee()
+# o1.show_employee()
 
         
