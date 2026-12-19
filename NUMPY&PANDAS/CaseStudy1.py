@@ -1,4 +1,4 @@
-# Case Study 2: Problem Statement Using the car_crashes dataset: 
+# Case Study 1: Problem Statement Using the car_crashes dataset: 
 # 1.	Create a NumPy array of total crashes from the dataset. (2 M) 
 # 2.	Create a Series for alcohol-related crashes (alcohol). (5 M) 
 # 3.	Check for missing values and fill missing entries in not_distracted using the column mean. (5 M) 
